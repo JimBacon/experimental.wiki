@@ -9,3 +9,4 @@ Moreover, there are buttons to allow me to format text as e.g. **Bold**, _Italic
 
 Here is a `functionName()` in code
 
+Here is a [link to another page](This-is-a-second-page-in-the-Wiki)
